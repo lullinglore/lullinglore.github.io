@@ -1,0 +1,110 @@
+{
+  "limn": {
+    "id": "6d790aaf-1a50-42d6-9d41-0e821dc8e30b",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "feature",
+    "cosmicBody": {
+      "radius": 0.5,
+      "orbits": true,
+      "orbit": {
+        "distance": 3,
+        "inclination": 20,
+        "ascendingNode": -20
+      }
+    },
+    "transform": {
+      "position": [
+        28.52693,
+        -77.42255,
+        0
+      ],
+      "visibilityRange": {
+        "min": 0,
+        "max": 5000
+      }
+    },
+    "layers": [
+      {
+        "id": "6bd59022-7716-47b8-b196-c446c44f23b7",
+        "name": "map",
+        "enabled": true,
+        "layerType": "heightmap",
+        "heightmap": "heightmap1.png",
+        "extentX": {
+          "min": -90.875,
+          "max": -80
+        },
+        "extentY": {
+          "min": 19,
+          "max": 35.375
+        },
+        "width": 100000,
+        "height": 100000,
+        "geoReferenced": true,
+        "ramp": {
+          "presetId": "73c2ed0d-eb5e-44c0-bb68-14860ddf95ab"
+        }
+      },
+      {
+        "id": "79273e35-4abb-412a-bf27-f5b278232ea6",
+        "name": "map copy",
+        "enabled": false,
+        "layerType": "heightmap",
+        "heightmap": "heightmap1.png",
+        "extentX": {
+          "min": -81,
+          "max": -69
+        },
+        "extentY": {
+          "min": 19,
+          "max": 33.125
+        },
+        "width": 100000,
+        "height": 100000,
+        "geoReferenced": true,
+        "ramp": {
+          "presetId": "73c2ed0d-eb5e-44c0-bb68-14860ddf95ab"
+        }
+      },
+      {
+        "id": "eed8d30c-4495-489a-aa83-890243b620c5",
+        "name": "map copy copy",
+        "enabled": false,
+        "layerType": "heightmap",
+        "heightmap": "heightmap1.png",
+        "extentX": {
+          "min": -85,
+          "max": -74
+        },
+        "extentY": {
+          "min": 35.375,
+          "max": 45
+        },
+        "width": 100000,
+        "height": 100000,
+        "geoReferenced": true,
+        "ramp": {
+          "presetId": "73c2ed0d-eb5e-44c0-bb68-14860ddf95ab"
+        }
+      },
+      {
+        "id": "97f6ebfa-c437-4d81-938d-d10a690079f6",
+        "name": "model",
+        "enabled": true,
+        "layerType": "model",
+        "model": "stone_pillar.glb",
+        "scale": [
+          5000,
+          5000,
+          5000
+        ]
+      }
+    ]
+  },
+  "territory": {
+    "source": "reference",
+    "referenceFrom": "41698bca-44e6-40da-a07f-72e2e1bd508d"
+  }
+}

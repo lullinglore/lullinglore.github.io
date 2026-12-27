@@ -1,0 +1,11 @@
+{
+  "limn": {
+    "id": "8b589170-32a9-4937-85e1-a8b17aaaed52",
+    "version": 1
+  },
+  "visuals": {
+    "cosmicBody": {
+      "axialTilt": 33.375
+    }
+  }
+}

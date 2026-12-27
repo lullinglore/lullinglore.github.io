@@ -1,0 +1,19 @@
+{
+  "limn": {
+    "id": "7867f4f4-9d08-4078-a3cc-a03ca0174cd8",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "cosmicBody",
+    "star": {
+      "color": "#CD9D3C",
+      "radius": 1
+    },
+    "cosmicBody": {
+      "orbit": {
+        "distance": 2,
+        "period": 180
+      }
+    }
+  }
+}

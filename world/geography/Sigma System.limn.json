@@ -1,0 +1,21 @@
+{
+  "limn": {
+    "id": "a7bc428f-3d34-408c-807c-d8cd4c3614ba",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "star",
+    "star": {
+      "radius": 5.2,
+      "childOrder": [
+        "4745e13c-c532-4f10-8f2b-9158e950f41e",
+        "b116395a-15f1-40e8-8d9c-05557e0f47a4"
+      ],
+      "systemSpacing": 11,
+      "color": "#BF894A",
+      "size": 4,
+      "spinSpeed": 1.5,
+      "schematicSpacing": 6.5
+    }
+  }
+}

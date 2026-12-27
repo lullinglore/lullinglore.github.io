@@ -1,0 +1,32 @@
+{
+  "limn": {
+    "id": "f1ec247c-d156-4a78-8185-c3b0257c724f",
+    "version": 1
+  },
+  "visuals": {
+    "star": {
+      "radius": 2.1
+    },
+    "mode": "cosmicBody",
+    "cosmicBody": {
+      "radius": 0.7,
+      "orbit": {
+        "distance": 1
+      },
+      "surfaceTexture": "earth_equirect.jpg",
+      "axialTilt": -13.5
+    },
+    "transform": {
+      "position": [
+        48.375,
+        178.375,
+        0.5
+      ],
+      "scale": [
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

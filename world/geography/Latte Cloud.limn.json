@@ -1,0 +1,34 @@
+{
+  "limn": {
+    "id": "63bbefe6-d6a0-4105-bad3-de8ab1e0b649",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "cosmicBody",
+    "cosmicBody": {
+      "orbits": true,
+      "orbit": {
+        "period": 200,
+        "phase": 50,
+        "distance": 3
+      },
+      "axialTilt": -78.75,
+      "radius": 0.25,
+      "rotationPeriod": 0.01
+    },
+    "layers": [
+      {
+        "id": "6ed5ae52-af45-4788-8310-7bcc017824b5",
+        "name": "",
+        "enabled": true,
+        "layerType": "model",
+        "model": "Earth_lowpoly.glb",
+        "position": [
+          0,
+          0,
+          -1
+        ]
+      }
+    ]
+  }
+}

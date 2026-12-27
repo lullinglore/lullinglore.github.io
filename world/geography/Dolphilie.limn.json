@@ -1,0 +1,128 @@
+{
+  "limn": {
+    "id": "41698bca-44e6-40da-a07f-72e2e1bd508d",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "feature",
+    "transform": {
+      "position": [
+        0.5,
+        0.5,
+        0
+      ],
+      "visibilityRange": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "layers": [
+      {
+        "id": "e7b046ff-ee5e-4f04-a79e-d6b81567085f",
+        "name": "stonescatter",
+        "enabled": false,
+        "layerType": "sprite",
+        "model": "stone_pillar.glb",
+        "rotation": [
+          8.25,
+          0,
+          0
+        ],
+        "seed": 4,
+        "scaleRange": {
+          "min": 50,
+          "max": 200
+        },
+        "density": 0.1,
+        "firstFrame": "220101.jpg",
+        "count": 500,
+        "lastFrame": "230224.jpg",
+        "liveliness": 50,
+        "scatter": true
+      },
+      {
+        "id": "2f0234a6-8cfa-42db-a165-72f7dadcc494",
+        "name": "stone2",
+        "enabled": true,
+        "layerType": "model",
+        "model": "skinned_morph.glb",
+        "position": [
+          15.75,
+          0,
+          0
+        ],
+        "scale": [
+          100,
+          100,
+          100
+        ],
+        "scatter": true,
+        "scaleRange": {
+          "min": 3,
+          "max": 13.7
+        },
+        "animate": true
+      },
+      {
+        "id": "9c0de336-b979-48d6-99fa-7b0d3c6cc3e8",
+        "name": "2D",
+        "enabled": true,
+        "layerType": "sprite",
+        "sprite": "Therre.png",
+        "position": [
+          -31.375,
+          0,
+          0
+        ],
+        "firstFrame": "250101.jpg",
+        "lastFrame": "220101.jpg",
+        "fps": 2,
+        "rotation": [
+          -12.5,
+          -21.125,
+          0
+        ],
+        "scale": [
+          3.2125,
+          3.2125,
+          3.2125
+        ]
+      }
+    ]
+  },
+  "territory": {
+    "territory": {
+      "type": "MultiPolygon",
+      "coordinates": [
+        [
+          [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              1,
+              1
+            ],
+            [
+              0,
+              1
+            ],
+            [
+              0,
+              0
+            ]
+          ]
+        ]
+      ]
+    },
+    "areaHeight": {
+      "min": 0,
+      "max": 10
+    }
+  }
+}

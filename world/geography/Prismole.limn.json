@@ -1,0 +1,22 @@
+{
+  "limn": {
+    "id": "b116395a-15f1-40e8-8d9c-05557e0f47a4",
+    "version": 1
+  },
+  "visuals": {
+    "mode": "cosmicBody",
+    "cosmicBody": {
+      "radius": 7,
+      "axialTilt": 25,
+      "orbit": {
+        "distance": 6,
+        "period": -300,
+        "inclination": -20,
+        "ascendingNode": -20,
+        "phase": 10
+      },
+      "rotationPeriod": 70,
+      "orbits": true
+    }
+  }
+}
